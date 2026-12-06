@@ -411,6 +411,13 @@ nav{
     box-shadow: 6px 6px 0 #111;
 }
 
+.mockupAppEtudiant {
+    width: 300px;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
     /* Pastille numérotée qui déborde du coin */
 .badge {
     position: absolute;
@@ -848,6 +855,11 @@ nav{
             margin-bottom: 15px;
             max-width: 330px;
             flex-direction: column;
+        } 
+
+        .mockupAppEtudiant{
+            width: 300px;
+            height: auto;
         }
 
         .ContainerDownload{
